@@ -6,7 +6,7 @@
     <color name="colorPrimaryDark">#1558B0</color>
     <color name="ic_launcher_background">#3F51B5</color>
     <color name="white">#FFFFFFFF</color>
-    <string name="app_name">Lab 19 – Room MVVM Notes</string>
+    <string name="app_name">Number Book</string>
     <style name="Theme.Lab19RoomMVVM" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
         <item name="colorPrimary">@color/colorPrimary</item>
         <item name="colorPrimaryVariant">@color/colorPrimaryDark</item>

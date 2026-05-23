@@ -8,6 +8,9 @@
         android:minSdkVersion="26"
         android:targetSdkVersion="34" />
 
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+
     <permission
         android:name="com.example.roommvvmdemo.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
         android:protectionLevel="signature" />
@@ -24,7 +27,8 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:testOnly="true"
-        android:theme="@style/Theme.Lab19RoomMVVM" >
+        android:theme="@style/Theme.Lab19RoomMVVM"
+        android:usesCleartextTraffic="true" >
         <activity
             android:name="com.example.roommvvmdemo.ui.MainActivity"
             android:exported="true" >

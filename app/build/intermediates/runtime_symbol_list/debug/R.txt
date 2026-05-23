@@ -2971,6 +2971,7 @@ int drawable abc_textfield_search_material 0x7f070075
 int drawable abc_vector_test 0x7f070076
 int drawable avd_hide_password 0x7f070077
 int drawable avd_show_password 0x7f070078
+int drawable badge_bg 0x7f0700dd
 int drawable btn_checkbox_checked_mtrl 0x7f070079
 int drawable btn_checkbox_checked_to_unchecked_mtrl_animation 0x7f07007a
 int drawable btn_checkbox_unchecked_mtrl 0x7f07007b
@@ -2979,6 +2980,7 @@ int drawable btn_radio_off_mtrl 0x7f07007d
 int drawable btn_radio_off_to_on_mtrl_animation 0x7f07007e
 int drawable btn_radio_on_mtrl 0x7f07007f
 int drawable btn_radio_on_to_off_mtrl_animation 0x7f070080
+int drawable circle_avatar 0x7f0700de
 int drawable design_fab_background 0x7f070081
 int drawable design_ic_visibility 0x7f070082
 int drawable design_ic_visibility_off 0x7f070083
@@ -3170,8 +3172,9 @@ int id bounceBoth 0x7f08005f
 int id bounceEnd 0x7f080060
 int id bounceStart 0x7f080061
 int id buttonPanel 0x7f080062
-int id button_add_note 0x7f080063
-int id button_delete_all 0x7f080064
+int id button_load_local 0x7f0801f7
+int id button_search 0x7f0801f8
+int id button_sync 0x7f0801f9
 int id cache_measures 0x7f080065
 int id callMeasure 0x7f080066
 int id cancel_button 0x7f080067
@@ -3245,8 +3248,7 @@ int id easeOut 0x7f0800aa
 int id east 0x7f0800ab
 int id edge 0x7f0800ac
 int id edit_query 0x7f0800ad
-int id edit_text_description 0x7f0800ae
-int id edit_text_title 0x7f0800af
+int id edit_text_search 0x7f0801fa
 int id elastic 0x7f0800b0
 int id embed 0x7f0800b1
 int id end 0x7f0800b2
@@ -3306,6 +3308,7 @@ int id jumpToEnd 0x7f0800e7
 int id jumpToStart 0x7f0800e8
 int id labeled 0x7f0800e9
 int id layout 0x7f0800ea
+int id layout_avatar 0x7f0801fb
 int id left 0x7f0800eb
 int id leftToRight 0x7f0800ec
 int id legacy 0x7f0800ed
@@ -3428,12 +3431,13 @@ int id pooling_container_listener_holder_tag 0x7f080161
 int id position 0x7f080162
 int id postLayout 0x7f080163
 int id pressed 0x7f080164
+int id progress_bar 0x7f0801fc
 int id progress_circular 0x7f080165
 int id progress_horizontal 0x7f080166
 int id radio 0x7f080167
 int id ratio 0x7f080168
 int id rectangles 0x7f080169
-int id recycler_view 0x7f08016a
+int id recycler_view_contacts 0x7f0801fd
 int id report_drawn 0x7f08016b
 int id reverseSawtooth 0x7f08016c
 int id right 0x7f08016d
@@ -3524,11 +3528,14 @@ int id textSpacerNoButtons 0x7f0801c1
 int id textSpacerNoTitle 0x7f0801c2
 int id textStart 0x7f0801c3
 int id textTop 0x7f0801c4
+int id text_avatar_letter 0x7f0801fe
+int id text_badge_status 0x7f0801ff
+int id text_contact_name 0x7f080200
+int id text_contact_phone 0x7f080201
 int id text_input_end_icon 0x7f0801c5
 int id text_input_error_icon 0x7f0801c6
 int id text_input_start_icon 0x7f0801c7
-int id text_view_description 0x7f0801c8
-int id text_view_title 0x7f0801c9
+int id text_status 0x7f080202
 int id textinput_counter 0x7f0801ca
 int id textinput_error 0x7f0801cb
 int id textinput_helper_text 0x7f0801cc
@@ -3689,6 +3696,7 @@ int layout abc_search_view 0x7f0b0019
 int layout abc_select_dialog_material 0x7f0b001a
 int layout abc_tooltip 0x7f0b001b
 int layout activity_main 0x7f0b001c
+int layout contact_item 0x7f0b006b
 int layout custom_dialog 0x7f0b001d
 int layout design_bottom_navigation_item 0x7f0b001e
 int layout design_bottom_sheet_dialog 0x7f0b001f
@@ -3756,7 +3764,6 @@ int layout mtrl_picker_text_input_date 0x7f0b005c
 int layout mtrl_picker_text_input_date_range 0x7f0b005d
 int layout mtrl_search_bar 0x7f0b005e
 int layout mtrl_search_view 0x7f0b005f
-int layout note_item 0x7f0b0060
 int layout notification_action 0x7f0b0061
 int layout notification_action_tombstone 0x7f0b0062
 int layout notification_template_custom_big 0x7f0b0063
