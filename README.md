@@ -198,3 +198,14 @@ elseif ($method === 'GET' && isset($_GET['query'])) {
 ### Test 5 : Retour au Mode Local
 1. Videz le champ de recherche et cliquez sur **OK**, ou cliquez simplement sur **CHARGER CONTACTS**.
 2. *Résultat attendu :* La liste repasse en mode local, le badge redevenant bleu (**Mode Local**), et tous les contacts du téléphone s'affichent à nouveau.
+
+
+
+interface :
+
+<img width="645" height="1023" alt="image" src="https://github.com/user-attachments/assets/e95a5683-8f8a-4315-a4c6-9e83b18730db" />
+
+
+<img width="643" height="1022" alt="image" src="https://github.com/user-attachments/assets/5674dc78-fdeb-486f-a1d6-8901f21a7035" />
+   
+
